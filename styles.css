@@ -79,8 +79,25 @@ body {
   cursor: pointer;
   transition: background-color 0.3s;
   border: none;
+  margin-bottom: 20px;
 }
 
 .button:hover {
   background-color: #8B5CF6;
+}
+
+.btnReset {
+  width: 272px;
+  height: 30px;
+  background-color: #9683C3;
+  color: #ffffff;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border: none;
+}
+
+.btnReset:hover {
+  background-color: #4B3C6E;
 }

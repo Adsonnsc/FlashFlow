@@ -59,4 +59,11 @@ function nextCard() {
   }
 }
 
+function restartCards() {
+  currentCard = 0;
+  showAnswer = false;
+  btnNext.disabled = false;
+  initCard();
+}
+
 initCard();
